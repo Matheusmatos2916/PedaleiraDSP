@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PedaleiraDSP", "PedaleiraDSP.vcxproj", "{A5C96D5D-2672-4E35-B33B-27D65E42309B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tests", "tests\tests.vcxproj", "{5B2EDE0D-C8CE-4ED1-B6B2-6DA2F68A7768}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5C96D5D-2672-4E35-B33B-27D65E42309B}.Debug|x64.ActiveCfg = Debug|x64
+		{A5C96D5D-2672-4E35-B33B-27D65E42309B}.Debug|x64.Build.0 = Debug|x64
+		{A5C96D5D-2672-4E35-B33B-27D65E42309B}.Release|x64.ActiveCfg = Release|x64
+		{A5C96D5D-2672-4E35-B33B-27D65E42309B}.Release|x64.Build.0 = Release|x64
+		{5B2EDE0D-C8CE-4ED1-B6B2-6DA2F68A7768}.Debug|x64.ActiveCfg = Debug|x64
+		{5B2EDE0D-C8CE-4ED1-B6B2-6DA2F68A7768}.Debug|x64.Build.0 = Debug|x64
+		{5B2EDE0D-C8CE-4ED1-B6B2-6DA2F68A7768}.Release|x64.ActiveCfg = Release|x64
+		{5B2EDE0D-C8CE-4ED1-B6B2-6DA2F68A7768}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

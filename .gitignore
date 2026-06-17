@@ -1,0 +1,15 @@
+# Build
+build/
+bin/
+x64/
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# Visual Studio
+.vs/
+
+# Dados de teste
+data/input/
+data/output/
